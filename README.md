@@ -1,15 +1,21 @@
 # Ironwing Fury
 
-A jet combat game that runs in your browser: story missions, training, dogfights and free flight. One file, nothing to install.
+A jet combat game that runs in your browser: story missions, training, dogfights and free flight. Nothing to install.
+
+## [Play now](https://atlantsecurity.github.io/ironwing-fury/)
+
+The first start loads about 12 MB.
 
 ![The start screen of Ironwing Fury](screenshot.jpg)
 
-## [Download the game](https://github.com/atlantsecurity/ironwing-fury/releases/latest/download/ironwing-fury.html)
+## Play without internet
+
+[Download the game](https://github.com/atlantsecurity/ironwing-fury/releases/latest/download/ironwing-fury.html) and keep it on your computer.
 
 1. Download `ironwing-fury.html` (about 12 MB).
 2. Open it with a double click. It starts in your browser.
 
-You need a computer with a mouse and a current version of Firefox, Chrome or Edge. The game works without internet. Your progress stays in your browser, so keep the file in the same place.
+You need a computer with a mouse and a current version of Firefox, Chrome or Edge. Your progress stays in your browser: the online game and the downloaded file each keep their own, so leave the file in the same place.
 
 ## The main controls
 
